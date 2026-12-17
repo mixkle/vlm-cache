@@ -1,0 +1,48 @@
+2026-12-17T17:40:53+08:00 rq1_v1 e0
+{'index': 0, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 1, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 2, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 3, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.10it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  6.86it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  6.51it/s]
+A1 {'frame': 'A1', 'save_ms': 44.244881719350815, 'prefill_ms': 139.39119130373, 'transfer_ms': 3.408532589673996, 'peak_mib': 7395.85546875}
+A2 {'frame': 'A2', 'save_ms': 44.800978153944016, 'prefill_ms': 137.0650976896286, 'transfer_ms': 3.3423081040382385, 'peak_mib': 7395.85546875}
+A3 {'frame': 'A3', 'save_ms': 44.63338479399681, 'prefill_ms': 136.65814325213432, 'transfer_ms': 3.3490918576717377, 'peak_mib': 7395.85546875}
+A4 {'frame': 'A4', 'save_ms': 45.03503441810608, 'prefill_ms': 136.7667280137539, 'transfer_ms': 3.3310092985630035, 'peak_mib': 7395.85546875}
+A5 {'frame': 'A5', 'save_ms': 44.12243887782097, 'prefill_ms': 137.06819340586662, 'transfer_ms': 3.30163910984993, 'peak_mib': 7395.85546875}
+B {'frame': 'B', 'save_ms': 44.39903423190117, 'prefill_ms': 139.68076184391975, 'transfer_ms': 3.4100115299224854, 'peak_mib': 7395.85546875}
+Traceback (most recent call last):
+  File "./scripts/e0_smoke.py", line 89, in <module>
+    main()
+  File "./scripts/e0_smoke.py", line 81, in main
+    (OUT/"e0_report.md").write_text("\n".join(lines)+"\n")
+  File "<data-dir>/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/pathlib.py", line 1079, in write_text
+    return f.write(data)
+           ^^^^^^^^^^^^^
+UnicodeEncodeError: 'ascii' codec can't encode characters in position 5-11: ordinal not in range(128)
+2026-12-17T17:41:34+08:00 rq1_v1 e0
+{'index': 0, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 1, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 2, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 3, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.32it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  7.68it/s]
+A1 {'frame': 'A1', 'save_ms': 43.7457300722599, 'prefill_ms': 135.48797741532326, 'transfer_ms': 3.308292478322983, 'peak_mib': 7395.85546875}
+A2 {'frame': 'A2', 'save_ms': 43.228648602962494, 'prefill_ms': 136.39287278056145, 'transfer_ms': 4.4092051684856415, 'peak_mib': 7395.85546875}
+A3 {'frame': 'A3', 'save_ms': 43.42785105109215, 'prefill_ms': 136.53681427240372, 'transfer_ms': 4.444517195224762, 'peak_mib': 7395.85546875}
+A4 {'frame': 'A4', 'save_ms': 43.28383877873421, 'prefill_ms': 136.5363784134388, 'transfer_ms': 4.41843643784523, 'peak_mib': 7395.85546875}
+A5 {'frame': 'A5', 'save_ms': 43.92177611589432, 'prefill_ms': 136.5499086678028, 'transfer_ms': 4.419967532157898, 'peak_mib': 7395.85546875}
+B {'frame': 'B', 'save_ms': 43.75554248690605, 'prefill_ms': 136.84936240315437, 'transfer_ms': 3.312099725008011, 'peak_mib': 7395.85546875}
+# E0 缓存一致性检查
+
+视觉缓存形状为 `[36, 2, 256, 128]`，精度为 torch.bfloat16。
+预热两次后，五次测量的平均 Prefill 耗时为 136.30 ms，峰值显存为 7395.9 MiB。
+平均 GPU 到 CPU 转移耗时为 4.20 ms，平均保存耗时为 43.52 ms。
+
+- K 同图误差 P95 最大值为 0，跨图误差中位数为 0.785386。
+- V 同图误差 P95 最大值为 0，跨图误差中位数为 1.20548。
+
+检查通过。
+
+![误差分布](e0_similarity_distribution.png)
+Completed 2026-12-17T17:41:48+08:00

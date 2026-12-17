@@ -1,0 +1,5 @@
+2026-12-17T17:45:43+08:00 rq1_v1 verify
+smoke: 60 pairs, 2,211,840 rows verified
+full: 240 pairs, 8,847,360 rows verified
+All shared non-cross pairs match between smoke and full
+Completed 2026-12-17T17:45:51+08:00

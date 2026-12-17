@@ -1,0 +1,6 @@
+2026-12-17T17:39:20+08:00 rq1_v1 gpu
+{'index': 0, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 1, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 2, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 3, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+Completed 2026-12-17T17:39:20+08:00

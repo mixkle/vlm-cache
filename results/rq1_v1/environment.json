@@ -1,0 +1,47 @@
+{
+  "python": "3.11.16",
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "gpu": {
+    "index": 0,
+    "uuid": "GPU-redacted",
+    "free": 24242,
+    "util": 0,
+    "name": "NVIDIA GeForce RTX 3090",
+    "driver": "535.230.02",
+    "processes": []
+  },
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "revision": "1b5a7674d40a0ac9acef541a46fed12d710bd36b",
+  "dtype": "torch.bfloat16",
+  "attention": "sdpa",
+  "processor": {
+    "do_convert_rgb": true,
+    "do_normalize": true,
+    "do_rescale": true,
+    "do_resize": true,
+    "image_mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "image_processor_type": "Qwen2VLImageProcessor",
+    "image_std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "max_pixels": 12845056,
+    "merge_size": 2,
+    "min_pixels": 3136,
+    "patch_size": 14,
+    "processor_class": "Qwen2_5_VLProcessor",
+    "resample": 3,
+    "rescale_factor": 0.00392156862745098,
+    "size": {
+      "longest_edge": 12845056,
+      "shortest_edge": 3136
+    },
+    "temporal_patch_size": 2
+  }
+}

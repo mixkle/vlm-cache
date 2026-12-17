@@ -1,0 +1,20 @@
+model: Qwen/Qwen2.5-VL-3B-Instruct
+revision: 1b5a7674d40a0ac9acef541a46fed12d710bd36b
+attention: sdpa
+system: You are a helpful assistant.
+question: Describe the main objects in this image in one sentence.
+size: 448
+seed: 42
+padding: 128
+backgrounds: [7574, 1532, 162130, 31735, 39956, 6213, 26564, 173302, 16451, 76261, 41635, 49091]
+conditions:
+  A: [0.01, 0.05, 0.10, 0.20, 0.40]
+  B: [7, 14, 28, 56, 112]
+  C: [0.8, 0.9, 1.1, 1.2]
+  D: [7, 14, 28, 56]
+gpu: {free_mib: 20480, max_util: 5}
+e0_tolerance: 0.001
+cosine_thresholds: [0.90, 0.95, 0.98, 0.99, 0.995]
+relative_l2_thresholds: [0.05, 0.10, 0.20, 0.30]
+primary: [0.99, 0.10]
+bootstrap: 1000

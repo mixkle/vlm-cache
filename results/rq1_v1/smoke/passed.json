@@ -1,0 +1,6 @@
+{
+  "fingerprint": "081f5c5c7c54ba29b84d171ec0810f2bdd6cdacdd75b25056bdc874f6facc296",
+  "dtype": "torch.bfloat16",
+  "n_pairs": 60,
+  "n_frames": 63
+}

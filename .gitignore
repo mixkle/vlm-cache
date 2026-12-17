@@ -1,0 +1,17 @@
+.venv/
+.cache/
+.ssh-control
+__pycache__/
+.pytest_cache/
+*.pyc
+data/
+models/
+runs/
+results/
+*.log
+.local-env/
+
+# Local credentials and private deployment settings
+WSL_vlm_cache.txt
+.env
+.env.*

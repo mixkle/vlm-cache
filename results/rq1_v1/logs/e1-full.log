@@ -1,0 +1,287 @@
+2026-12-17T17:43:00+08:00 rq1_v1 e1-full
+Prepared 252 frames, 240 pairs
+{'index': 0, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 1, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 2, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 3, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+1/252 7574_base resumed
+2/252 7574_repeat resumed
+3/252 7574_object resumed
+4/252 7574_A_0.01 resumed
+5/252 7574_A_0.05 resumed
+6/252 7574_A_0.1 resumed
+7/252 7574_A_0.2 resumed
+8/252 7574_A_0.4 resumed
+9/252 7574_B_7 resumed
+10/252 7574_B_14 resumed
+11/252 7574_B_28 resumed
+12/252 7574_B_56 resumed
+13/252 7574_B_112 resumed
+14/252 7574_C_0.8 resumed
+15/252 7574_C_0.9 resumed
+16/252 7574_C_1.1 resumed
+17/252 7574_C_1.2 resumed
+18/252 7574_D_7 resumed
+19/252 7574_D_14 resumed
+20/252 7574_D_28 resumed
+21/252 7574_D_56 resumed
+22/252 1532_base resumed
+23/252 1532_repeat resumed
+24/252 1532_object resumed
+25/252 1532_A_0.01 resumed
+26/252 1532_A_0.05 resumed
+27/252 1532_A_0.1 resumed
+28/252 1532_A_0.2 resumed
+29/252 1532_A_0.4 resumed
+30/252 1532_B_7 resumed
+31/252 1532_B_14 resumed
+32/252 1532_B_28 resumed
+33/252 1532_B_56 resumed
+34/252 1532_B_112 resumed
+35/252 1532_C_0.8 resumed
+36/252 1532_C_0.9 resumed
+37/252 1532_C_1.1 resumed
+38/252 1532_C_1.2 resumed
+39/252 1532_D_7 resumed
+40/252 1532_D_14 resumed
+41/252 1532_D_28 resumed
+42/252 1532_D_56 resumed
+43/252 162130_base resumed
+44/252 162130_repeat resumed
+45/252 162130_object resumed
+46/252 162130_A_0.01 resumed
+47/252 162130_A_0.05 resumed
+48/252 162130_A_0.1 resumed
+49/252 162130_A_0.2 resumed
+50/252 162130_A_0.4 resumed
+51/252 162130_B_7 resumed
+52/252 162130_B_14 resumed
+53/252 162130_B_28 resumed
+54/252 162130_B_56 resumed
+55/252 162130_B_112 resumed
+56/252 162130_C_0.8 resumed
+57/252 162130_C_0.9 resumed
+58/252 162130_C_1.1 resumed
+59/252 162130_C_1.2 resumed
+60/252 162130_D_7 resumed
+61/252 162130_D_14 resumed
+62/252 162130_D_28 resumed
+63/252 162130_D_56 resumed
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.22it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  7.57it/s]
+64/252 31735_base prefill=940.68 ms save=44.58 ms
+65/252 31735_repeat prefill=140.67 ms save=43.89 ms
+66/252 31735_object prefill=140.59 ms save=44.73 ms
+67/252 31735_A_0.01 prefill=140.62 ms save=44.14 ms
+68/252 31735_A_0.05 prefill=141.12 ms save=44.81 ms
+69/252 31735_A_0.1 prefill=141.76 ms save=43.87 ms
+70/252 31735_A_0.2 prefill=140.08 ms save=43.79 ms
+71/252 31735_A_0.4 prefill=145.63 ms save=44.34 ms
+72/252 31735_B_7 prefill=140.93 ms save=43.71 ms
+73/252 31735_B_14 prefill=139.97 ms save=44.18 ms
+74/252 31735_B_28 prefill=141.12 ms save=44.22 ms
+75/252 31735_B_56 prefill=140.10 ms save=44.29 ms
+76/252 31735_B_112 prefill=139.99 ms save=55.29 ms
+77/252 31735_C_0.8 prefill=139.85 ms save=42.70 ms
+78/252 31735_C_0.9 prefill=139.86 ms save=41.88 ms
+79/252 31735_C_1.1 prefill=143.41 ms save=44.28 ms
+80/252 31735_C_1.2 prefill=140.05 ms save=43.76 ms
+81/252 31735_D_7 prefill=139.59 ms save=43.80 ms
+82/252 31735_D_14 prefill=140.07 ms save=44.29 ms
+83/252 31735_D_28 prefill=139.97 ms save=44.30 ms
+84/252 31735_D_56 prefill=140.02 ms save=44.05 ms
+85/252 39956_base prefill=139.90 ms save=44.11 ms
+86/252 39956_repeat prefill=143.23 ms save=43.49 ms
+87/252 39956_object prefill=140.11 ms save=41.41 ms
+88/252 39956_A_0.01 prefill=143.92 ms save=43.44 ms
+89/252 39956_A_0.05 prefill=140.31 ms save=42.05 ms
+90/252 39956_A_0.1 prefill=139.91 ms save=42.22 ms
+91/252 39956_A_0.2 prefill=140.18 ms save=41.77 ms
+92/252 39956_A_0.4 prefill=141.63 ms save=41.97 ms
+93/252 39956_B_7 prefill=139.82 ms save=41.76 ms
+94/252 39956_B_14 prefill=140.20 ms save=40.71 ms
+95/252 39956_B_28 prefill=140.99 ms save=42.34 ms
+96/252 39956_B_56 prefill=139.94 ms save=41.51 ms
+97/252 39956_B_112 prefill=140.14 ms save=41.52 ms
+98/252 39956_C_0.8 prefill=143.59 ms save=42.82 ms
+99/252 39956_C_0.9 prefill=146.48 ms save=44.59 ms
+100/252 39956_C_1.1 prefill=143.45 ms save=43.39 ms
+101/252 39956_C_1.2 prefill=144.97 ms save=45.74 ms
+102/252 39956_D_7 prefill=145.89 ms save=45.81 ms
+103/252 39956_D_14 prefill=145.35 ms save=45.46 ms
+104/252 39956_D_28 prefill=146.51 ms save=44.46 ms
+105/252 39956_D_56 prefill=143.62 ms save=43.35 ms
+106/252 6213_base prefill=142.32 ms save=44.45 ms
+107/252 6213_repeat prefill=142.59 ms save=44.57 ms
+108/252 6213_object prefill=141.98 ms save=44.44 ms
+109/252 6213_A_0.01 prefill=143.30 ms save=44.78 ms
+110/252 6213_A_0.05 prefill=140.89 ms save=44.63 ms
+111/252 6213_A_0.1 prefill=142.32 ms save=45.20 ms
+112/252 6213_A_0.2 prefill=141.26 ms save=44.18 ms
+113/252 6213_A_0.4 prefill=145.02 ms save=44.53 ms
+114/252 6213_B_7 prefill=141.63 ms save=44.45 ms
+115/252 6213_B_14 prefill=141.42 ms save=44.40 ms
+116/252 6213_B_28 prefill=140.64 ms save=44.77 ms
+117/252 6213_B_56 prefill=146.08 ms save=46.11 ms
+118/252 6213_B_112 prefill=142.61 ms save=44.50 ms
+119/252 6213_C_0.8 prefill=141.38 ms save=44.63 ms
+120/252 6213_C_0.9 prefill=142.07 ms save=44.90 ms
+121/252 6213_C_1.1 prefill=140.81 ms save=45.42 ms
+122/252 6213_C_1.2 prefill=141.27 ms save=44.29 ms
+123/252 6213_D_7 prefill=141.52 ms save=44.32 ms
+124/252 6213_D_14 prefill=141.53 ms save=44.89 ms
+125/252 6213_D_28 prefill=141.82 ms save=44.41 ms
+126/252 6213_D_56 prefill=141.74 ms save=43.93 ms
+127/252 26564_base prefill=140.77 ms save=43.82 ms
+128/252 26564_repeat prefill=140.15 ms save=46.61 ms
+129/252 26564_object prefill=140.38 ms save=45.01 ms
+130/252 26564_A_0.01 prefill=140.72 ms save=41.46 ms
+131/252 26564_A_0.05 prefill=140.09 ms save=41.46 ms
+132/252 26564_A_0.1 prefill=140.57 ms save=41.60 ms
+133/252 26564_A_0.2 prefill=140.15 ms save=41.63 ms
+134/252 26564_A_0.4 prefill=140.27 ms save=41.65 ms
+135/252 26564_B_7 prefill=143.41 ms save=41.27 ms
+136/252 26564_B_14 prefill=140.40 ms save=41.66 ms
+137/252 26564_B_28 prefill=139.98 ms save=41.60 ms
+138/252 26564_B_56 prefill=140.05 ms save=41.24 ms
+139/252 26564_B_112 prefill=142.10 ms save=41.33 ms
+140/252 26564_C_0.8 prefill=140.13 ms save=41.97 ms
+141/252 26564_C_0.9 prefill=140.94 ms save=41.41 ms
+142/252 26564_C_1.1 prefill=140.12 ms save=41.42 ms
+143/252 26564_C_1.2 prefill=143.15 ms save=41.52 ms
+144/252 26564_D_7 prefill=140.70 ms save=41.07 ms
+145/252 26564_D_14 prefill=140.01 ms save=41.65 ms
+146/252 26564_D_28 prefill=140.23 ms save=41.21 ms
+147/252 26564_D_56 prefill=140.00 ms save=41.79 ms
+148/252 173302_base prefill=141.76 ms save=41.32 ms
+149/252 173302_repeat prefill=139.99 ms save=41.47 ms
+150/252 173302_object prefill=140.09 ms save=41.56 ms
+151/252 173302_A_0.01 prefill=140.04 ms save=41.55 ms
+152/252 173302_A_0.05 prefill=141.18 ms save=41.30 ms
+153/252 173302_A_0.1 prefill=141.51 ms save=41.93 ms
+154/252 173302_A_0.2 prefill=140.04 ms save=41.43 ms
+155/252 173302_A_0.4 prefill=140.05 ms save=42.22 ms
+156/252 173302_B_7 prefill=144.27 ms save=41.62 ms
+157/252 173302_B_14 prefill=140.04 ms save=41.34 ms
+158/252 173302_B_28 prefill=140.20 ms save=41.45 ms
+159/252 173302_B_56 prefill=140.51 ms save=41.05 ms
+160/252 173302_B_112 prefill=140.25 ms save=41.42 ms
+161/252 173302_C_0.8 prefill=140.18 ms save=41.52 ms
+162/252 173302_C_0.9 prefill=140.37 ms save=44.14 ms
+163/252 173302_C_1.1 prefill=140.02 ms save=44.20 ms
+164/252 173302_C_1.2 prefill=142.08 ms save=43.51 ms
+165/252 173302_D_7 prefill=140.97 ms save=44.08 ms
+166/252 173302_D_14 prefill=140.32 ms save=44.04 ms
+167/252 173302_D_28 prefill=140.30 ms save=41.17 ms
+168/252 173302_D_56 prefill=142.17 ms save=41.31 ms
+169/252 16451_base prefill=140.36 ms save=41.18 ms
+170/252 16451_repeat prefill=140.59 ms save=41.76 ms
+171/252 16451_object prefill=140.35 ms save=41.55 ms
+172/252 16451_A_0.01 prefill=140.33 ms save=41.49 ms
+173/252 16451_A_0.05 prefill=143.42 ms save=41.55 ms
+174/252 16451_A_0.1 prefill=140.21 ms save=41.56 ms
+175/252 16451_A_0.2 prefill=140.36 ms save=40.99 ms
+176/252 16451_A_0.4 prefill=140.34 ms save=41.17 ms
+177/252 16451_B_7 prefill=141.01 ms save=41.15 ms
+178/252 16451_B_14 prefill=140.26 ms save=41.14 ms
+179/252 16451_B_28 prefill=140.42 ms save=41.61 ms
+180/252 16451_B_56 prefill=140.20 ms save=41.16 ms
+181/252 16451_B_112 prefill=142.49 ms save=41.46 ms
+182/252 16451_C_0.8 prefill=140.25 ms save=42.07 ms
+183/252 16451_C_0.9 prefill=140.43 ms save=41.63 ms
+184/252 16451_C_1.1 prefill=141.30 ms save=42.40 ms
+185/252 16451_C_1.2 prefill=142.91 ms save=41.31 ms
+186/252 16451_D_7 prefill=140.23 ms save=41.93 ms
+187/252 16451_D_14 prefill=140.14 ms save=44.22 ms
+188/252 16451_D_28 prefill=140.19 ms save=43.69 ms
+189/252 16451_D_56 prefill=142.78 ms save=43.97 ms
+190/252 76261_base prefill=140.47 ms save=43.83 ms
+191/252 76261_repeat prefill=140.39 ms save=44.22 ms
+192/252 76261_object prefill=140.16 ms save=43.87 ms
+193/252 76261_A_0.01 prefill=140.29 ms save=44.17 ms
+194/252 76261_A_0.05 prefill=142.44 ms save=44.14 ms
+195/252 76261_A_0.1 prefill=140.32 ms save=44.54 ms
+196/252 76261_A_0.2 prefill=140.48 ms save=44.09 ms
+197/252 76261_A_0.4 prefill=140.54 ms save=44.18 ms
+198/252 76261_B_7 prefill=142.67 ms save=43.88 ms
+199/252 76261_B_14 prefill=140.38 ms save=45.78 ms
+200/252 76261_B_28 prefill=140.52 ms save=44.17 ms
+201/252 76261_B_56 prefill=140.99 ms save=44.14 ms
+202/252 76261_B_112 prefill=142.55 ms save=44.05 ms
+203/252 76261_C_0.8 prefill=140.18 ms save=44.63 ms
+204/252 76261_C_0.9 prefill=140.70 ms save=44.18 ms
+205/252 76261_C_1.1 prefill=140.49 ms save=44.25 ms
+206/252 76261_C_1.2 prefill=143.30 ms save=44.06 ms
+207/252 76261_D_7 prefill=140.34 ms save=44.24 ms
+208/252 76261_D_14 prefill=140.56 ms save=43.89 ms
+209/252 76261_D_28 prefill=140.24 ms save=44.02 ms
+210/252 76261_D_56 prefill=140.28 ms save=44.02 ms
+211/252 41635_base prefill=140.71 ms save=46.45 ms
+212/252 41635_repeat prefill=142.26 ms save=44.22 ms
+213/252 41635_object prefill=140.81 ms save=44.12 ms
+214/252 41635_A_0.01 prefill=142.45 ms save=43.86 ms
+215/252 41635_A_0.05 prefill=140.55 ms save=44.44 ms
+216/252 41635_A_0.1 prefill=140.32 ms save=43.81 ms
+217/252 41635_A_0.2 prefill=140.26 ms save=44.43 ms
+218/252 41635_A_0.4 prefill=140.35 ms save=44.45 ms
+219/252 41635_B_7 prefill=141.28 ms save=44.68 ms
+220/252 41635_B_14 prefill=141.31 ms save=44.33 ms
+221/252 41635_B_28 prefill=143.22 ms save=44.48 ms
+222/252 41635_B_56 prefill=140.67 ms save=44.44 ms
+223/252 41635_B_112 prefill=140.49 ms save=44.26 ms
+224/252 41635_C_0.8 prefill=143.30 ms save=44.06 ms
+225/252 41635_C_0.9 prefill=141.16 ms save=44.51 ms
+226/252 41635_C_1.1 prefill=140.55 ms save=44.36 ms
+227/252 41635_C_1.2 prefill=140.74 ms save=44.20 ms
+228/252 41635_D_7 prefill=143.84 ms save=44.22 ms
+229/252 41635_D_14 prefill=140.17 ms save=44.30 ms
+230/252 41635_D_28 prefill=140.38 ms save=43.86 ms
+231/252 41635_D_56 prefill=140.39 ms save=44.06 ms
+232/252 49091_base prefill=142.67 ms save=45.22 ms
+233/252 49091_repeat prefill=140.41 ms save=44.43 ms
+234/252 49091_object prefill=140.29 ms save=44.40 ms
+235/252 49091_A_0.01 prefill=140.35 ms save=43.93 ms
+236/252 49091_A_0.05 prefill=142.49 ms save=43.78 ms
+237/252 49091_A_0.1 prefill=140.99 ms save=44.25 ms
+238/252 49091_A_0.2 prefill=140.19 ms save=43.85 ms
+239/252 49091_A_0.4 prefill=140.20 ms save=44.04 ms
+240/252 49091_B_7 prefill=142.19 ms save=41.17 ms
+241/252 49091_B_14 prefill=140.21 ms save=41.87 ms
+242/252 49091_B_28 prefill=140.24 ms save=41.86 ms
+243/252 49091_B_56 prefill=140.25 ms save=41.95 ms
+244/252 49091_B_112 prefill=142.18 ms save=41.45 ms
+245/252 49091_C_0.8 prefill=140.36 ms save=42.19 ms
+246/252 49091_C_0.9 prefill=140.27 ms save=41.56 ms
+247/252 49091_C_1.1 prefill=140.14 ms save=41.31 ms
+248/252 49091_C_1.2 prefill=142.87 ms save=41.53 ms
+249/252 49091_D_7 prefill=140.86 ms save=41.89 ms
+250/252 49091_D_14 prefill=140.61 ms save=41.99 ms
+251/252 49091_D_28 prefill=140.37 ms save=41.91 ms
+252/252 49091_D_56 prefill=142.81 ms save=44.07 ms
+Analyzed 1/240
+Analyzed 11/240
+Analyzed 21/240
+Analyzed 31/240
+Analyzed 41/240
+Analyzed 51/240
+Analyzed 61/240
+Analyzed 71/240
+Analyzed 81/240
+Analyzed 91/240
+Analyzed 101/240
+Analyzed 111/240
+Analyzed 121/240
+Analyzed 131/240
+Analyzed 141/240
+Analyzed 151/240
+Analyzed 161/240
+Analyzed 171/240
+Analyzed 181/240
+Analyzed 191/240
+Analyzed 201/240
+Analyzed 211/240
+Analyzed 221/240
+Analyzed 231/240
+Finished 240 pairs
+Report complete runs/rq1_v1/full/report.md
+Completed 2026-12-17T17:45:38+08:00

@@ -1,0 +1,80 @@
+2026-12-17T17:41:48+08:00 rq1_v1 e1-smoke
+Prepared 63 frames, 60 pairs
+{'index': 0, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 1, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 2, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 3, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.37it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  7.74it/s]
+1/63 7574_base prefill=1047.88 ms save=43.93 ms
+2/63 7574_repeat prefill=140.32 ms save=43.98 ms
+3/63 7574_object prefill=140.70 ms save=44.24 ms
+4/63 7574_A_0.01 prefill=143.48 ms save=44.03 ms
+5/63 7574_A_0.05 prefill=141.47 ms save=43.88 ms
+6/63 7574_A_0.1 prefill=140.63 ms save=43.61 ms
+7/63 7574_A_0.2 prefill=140.55 ms save=44.06 ms
+8/63 7574_A_0.4 prefill=140.64 ms save=43.97 ms
+9/63 7574_B_7 prefill=140.40 ms save=43.65 ms
+10/63 7574_B_14 prefill=140.50 ms save=44.10 ms
+11/63 7574_B_28 prefill=140.81 ms save=43.80 ms
+12/63 7574_B_56 prefill=140.59 ms save=43.91 ms
+13/63 7574_B_112 prefill=140.84 ms save=44.31 ms
+14/63 7574_C_0.8 prefill=140.65 ms save=43.94 ms
+15/63 7574_C_0.9 prefill=140.81 ms save=44.01 ms
+16/63 7574_C_1.1 prefill=140.66 ms save=44.25 ms
+17/63 7574_C_1.2 prefill=140.57 ms save=44.15 ms
+18/63 7574_D_7 prefill=140.60 ms save=44.28 ms
+19/63 7574_D_14 prefill=141.60 ms save=44.61 ms
+20/63 7574_D_28 prefill=141.20 ms save=44.52 ms
+21/63 7574_D_56 prefill=140.61 ms save=43.87 ms
+22/63 1532_base prefill=140.88 ms save=44.18 ms
+23/63 1532_repeat prefill=140.64 ms save=44.45 ms
+24/63 1532_object prefill=140.91 ms save=44.58 ms
+25/63 1532_A_0.01 prefill=140.84 ms save=44.42 ms
+26/63 1532_A_0.05 prefill=141.03 ms save=44.56 ms
+27/63 1532_A_0.1 prefill=140.84 ms save=44.27 ms
+28/63 1532_A_0.2 prefill=141.11 ms save=44.55 ms
+29/63 1532_A_0.4 prefill=140.73 ms save=44.58 ms
+30/63 1532_B_7 prefill=140.24 ms save=44.25 ms
+31/63 1532_B_14 prefill=143.70 ms save=44.27 ms
+32/63 1532_B_28 prefill=140.55 ms save=44.36 ms
+33/63 1532_B_56 prefill=140.67 ms save=44.21 ms
+34/63 1532_B_112 prefill=140.61 ms save=43.83 ms
+35/63 1532_C_0.8 prefill=142.01 ms save=43.91 ms
+36/63 1532_C_0.9 prefill=140.41 ms save=44.52 ms
+37/63 1532_C_1.1 prefill=140.41 ms save=44.67 ms
+38/63 1532_C_1.2 prefill=140.59 ms save=44.24 ms
+39/63 1532_D_7 prefill=143.21 ms save=43.73 ms
+40/63 1532_D_14 prefill=142.02 ms save=44.19 ms
+41/63 1532_D_28 prefill=140.84 ms save=44.02 ms
+42/63 1532_D_56 prefill=141.03 ms save=44.11 ms
+43/63 162130_base prefill=141.96 ms save=43.87 ms
+44/63 162130_repeat prefill=140.76 ms save=44.77 ms
+45/63 162130_object prefill=141.01 ms save=44.43 ms
+46/63 162130_A_0.01 prefill=141.51 ms save=44.36 ms
+47/63 162130_A_0.05 prefill=141.06 ms save=44.25 ms
+48/63 162130_A_0.1 prefill=143.13 ms save=44.01 ms
+49/63 162130_A_0.2 prefill=141.37 ms save=44.30 ms
+50/63 162130_A_0.4 prefill=140.62 ms save=44.24 ms
+51/63 162130_B_7 prefill=140.89 ms save=44.12 ms
+52/63 162130_B_14 prefill=141.80 ms save=44.09 ms
+53/63 162130_B_28 prefill=140.81 ms save=44.24 ms
+54/63 162130_B_56 prefill=140.95 ms save=44.33 ms
+55/63 162130_B_112 prefill=140.78 ms save=44.56 ms
+56/63 162130_C_0.8 prefill=142.51 ms save=43.75 ms
+57/63 162130_C_0.9 prefill=140.70 ms save=44.12 ms
+58/63 162130_C_1.1 prefill=141.04 ms save=44.29 ms
+59/63 162130_C_1.2 prefill=140.88 ms save=44.17 ms
+60/63 162130_D_7 prefill=142.31 ms save=44.01 ms
+61/63 162130_D_14 prefill=140.95 ms save=44.23 ms
+62/63 162130_D_28 prefill=141.14 ms save=44.48 ms
+63/63 162130_D_56 prefill=141.04 ms save=44.22 ms
+Analyzed 1/60
+Analyzed 11/60
+Analyzed 21/60
+Analyzed 31/60
+Analyzed 41/60
+Analyzed 51/60
+Finished 60 pairs
+Report complete runs/rq1_v1/smoke/report.md
+Completed 2026-12-17T17:42:54+08:00
