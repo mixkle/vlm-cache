@@ -1,0 +1,9 @@
+{
+  "index": 0,
+  "uuid": "GPU-redacted",
+  "free": 24242,
+  "util": 0,
+  "name": "NVIDIA GeForce RTX 3090",
+  "driver": "535.230.02",
+  "processes": []
+}

@@ -1,0 +1,27 @@
+Frozen 48 questions b1ada81852120fc63880391296092752aaca2fdcb0651784a4cf13c842d57764
+{'index': 0, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 1, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 2, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 3, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.54it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  7.98it/s]
+Exact split 8
+Exact split 16
+Exact split 24
+Exact split 32
+Exact split 40
+Exact split 48
+Split checks 0.0008809854625724256 0.023849600926041603 1.0
+VQA 4 / 48
+VQA 8 / 48
+VQA 12 / 48
+VQA 16 / 48
+VQA 20 / 48
+VQA 24 / 48
+VQA 28 / 48
+VQA 32 / 48
+VQA 36 / 48
+VQA 40 / 48
+VQA 44 / 48
+VQA 48 / 48
+E4 complete 2064 trials

@@ -1,0 +1,270 @@
+2026-12-17T18:22:15+08:00 rq1_v1 e2
+pedestrians 300 1099highway  ['pedestrians/', 'pedestrians/groundtruth/', 'pedestrians/groundtruth/gt000001.png']470
+backdoor 400 2000  1700 ['highway/', 'highway/groundtruth/', 'highway/groundtruth/gt000001.png']
+office 570 2050['backdoor/', 'backdoor/groundtruth/', 'backdoor/groundtruth/gt000001.png']PETS2006  ['office/', 'office/groundtruth/', 'office/groundtruth/gt000001.png']300 1200 
+
+['PETS2006/', 'PETS2006/groundtruth/', 'PETS2006/groundtruth/gt000001.png']
+bungalows 300 1700 ['bungalows/', 'bungalows/groundtruth/', 'bungalows/groundtruth/gt000001.png']
+Prepared 240 CDnet frames and 1494 pairs including controls
+{'index': 0, 'uuid': 'GPU-redacted', 'free': 16071, 'util': 35, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': ['2350650']}
+{'index': 1, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 2, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+{'index': 3, 'uuid': 'GPU-redacted', 'free': 24242, 'util': 0, 'name': 'NVIDIA GeForce RTX 3090', 'driver': '535.230.02', 'processes': []}
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.35it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  7.76it/s]
+1/240 cd_highway_001065 prefill=991.40 ms save=45.24 ms
+2/240 cd_highway_001066 prefill=137.93 ms save=45.43 ms
+3/240 cd_highway_001067 prefill=136.42 ms save=45.13 ms
+4/240 cd_highway_001068 prefill=136.22 ms save=45.33 ms
+5/240 cd_highway_001069 prefill=137.68 ms save=45.06 ms
+6/240 cd_highway_001070 prefill=136.47 ms save=44.17 ms
+7/240 cd_highway_001071 prefill=136.27 ms save=43.83 ms
+8/240 cd_highway_001072 prefill=136.28 ms save=42.95 ms
+9/240 cd_highway_001073 prefill=136.81 ms save=42.87 ms
+10/240 cd_highway_001074 prefill=136.26 ms save=42.47 ms
+11/240 cd_highway_001075 prefill=137.94 ms save=43.77 ms
+12/240 cd_highway_001076 prefill=136.47 ms save=42.71 ms
+13/240 cd_highway_001077 prefill=136.36 ms save=42.37 ms
+14/240 cd_highway_001078 prefill=137.19 ms save=43.19 ms
+15/240 cd_highway_001079 prefill=139.90 ms save=42.61 ms
+16/240 cd_highway_001080 prefill=136.78 ms save=42.58 ms
+17/240 cd_highway_001081 prefill=139.12 ms save=42.66 ms
+18/240 cd_highway_001082 prefill=136.01 ms save=42.71 ms
+19/240 cd_highway_001083 prefill=136.19 ms save=42.71 ms
+20/240 cd_highway_001084 prefill=141.34 ms save=43.18 ms
+21/240 cd_highway_001085 prefill=136.35 ms save=42.66 ms
+22/240 cd_highway_001086 prefill=136.58 ms save=42.64 ms
+23/240 cd_highway_001087 prefill=137.16 ms save=43.14 ms
+24/240 cd_highway_001088 prefill=136.64 ms save=42.66 ms
+25/240 cd_highway_001089 prefill=138.56 ms save=42.41 ms
+26/240 cd_highway_001090 prefill=139.56 ms save=42.70 ms
+27/240 cd_highway_001091 prefill=136.39 ms save=42.75 ms
+28/240 cd_highway_001092 prefill=136.53 ms save=42.89 ms
+29/240 cd_highway_001093 prefill=138.78 ms save=43.40 ms
+30/240 cd_highway_001094 prefill=136.44 ms save=43.58 ms
+31/240 cd_highway_001095 prefill=136.49 ms save=43.06 ms
+32/240 cd_highway_001096 prefill=136.35 ms save=42.64 ms
+33/240 cd_highway_001097 prefill=137.29 ms save=44.75 ms
+34/240 cd_highway_001098 prefill=139.11 ms save=43.36 ms
+35/240 cd_highway_001099 prefill=137.35 ms save=43.02 ms
+36/240 cd_highway_001100 prefill=137.77 ms save=44.80 ms
+37/240 cd_highway_001101 prefill=144.21 ms save=45.35 ms
+38/240 cd_highway_001102 prefill=136.42 ms save=44.53 ms
+39/240 cd_highway_001103 prefill=138.19 ms save=45.75 ms
+40/240 cd_highway_001104 prefill=137.44 ms save=44.46 ms
+41/240 cd_office_001290 prefill=140.12 ms save=45.16 ms
+42/240 cd_office_001291 prefill=137.75 ms save=42.70 ms
+43/240 cd_office_001292 prefill=137.55 ms save=46.11 ms
+44/240 cd_office_001293 prefill=143.34 ms save=43.59 ms
+45/240 cd_office_001294 prefill=143.73 ms save=45.85 ms
+46/240 cd_office_001295 prefill=140.18 ms save=43.98 ms
+47/240 cd_office_001296 prefill=139.56 ms save=43.04 ms
+48/240 cd_office_001297 prefill=136.41 ms save=42.52 ms
+49/240 cd_office_001298 prefill=138.20 ms save=44.04 ms
+50/240 cd_office_001299 prefill=136.76 ms save=42.61 ms
+51/240 cd_office_001300 prefill=136.81 ms save=42.67 ms
+52/240 cd_office_001301 prefill=136.28 ms save=42.52 ms
+53/240 cd_office_001302 prefill=136.40 ms save=43.83 ms
+54/240 cd_office_001303 prefill=136.40 ms save=43.46 ms
+55/240 cd_office_001304 prefill=136.99 ms save=47.01 ms
+56/240 cd_office_001305 prefill=136.51 ms save=42.36 ms
+57/240 cd_office_001306 prefill=138.18 ms save=44.37 ms
+58/240 cd_office_001307 prefill=136.60 ms save=42.71 ms
+59/240 cd_office_001308 prefill=136.21 ms save=45.73 ms
+60/240 cd_office_001309 prefill=136.61 ms save=42.48 ms
+61/240 cd_office_001310 prefill=137.42 ms save=43.30 ms
+62/240 cd_office_001311 prefill=136.23 ms save=42.79 ms
+63/240 cd_office_001312 prefill=136.61 ms save=42.86 ms
+64/240 cd_office_001313 prefill=136.47 ms save=42.58 ms
+65/240 cd_office_001314 prefill=136.59 ms save=43.36 ms
+66/240 cd_office_001315 prefill=136.53 ms save=42.81 ms
+67/240 cd_office_001316 prefill=136.32 ms save=43.29 ms
+68/240 cd_office_001317 prefill=138.06 ms save=44.40 ms
+69/240 cd_office_001318 prefill=136.50 ms save=42.57 ms
+70/240 cd_office_001319 prefill=136.59 ms save=43.11 ms
+71/240 cd_office_001320 prefill=136.16 ms save=42.34 ms
+72/240 cd_office_001321 prefill=136.62 ms save=44.21 ms
+73/240 cd_office_001322 prefill=136.20 ms save=42.50 ms
+74/240 cd_office_001323 prefill=136.82 ms save=42.20 ms
+75/240 cd_office_001324 prefill=139.70 ms save=42.77 ms
+76/240 cd_office_001325 prefill=136.33 ms save=44.92 ms
+77/240 cd_office_001326 prefill=138.73 ms save=42.81 ms
+78/240 cd_office_001327 prefill=136.51 ms save=43.14 ms
+79/240 cd_office_001328 prefill=136.86 ms save=42.50 ms
+80/240 cd_office_001329 prefill=136.26 ms save=43.33 ms
+81/240 cd_pedestrians_000680 prefill=138.12 ms save=43.13 ms
+82/240 cd_pedestrians_000681 prefill=136.25 ms save=43.16 ms
+83/240 cd_pedestrians_000682 prefill=136.69 ms save=42.92 ms
+84/240 cd_pedestrians_000683 prefill=136.85 ms save=43.38 ms
+85/240 cd_pedestrians_000684 prefill=136.77 ms save=42.07 ms
+86/240 cd_pedestrians_000685 prefill=136.75 ms save=42.37 ms
+87/240 cd_pedestrians_000686 prefill=136.34 ms save=42.47 ms
+88/240 cd_pedestrians_000687 prefill=136.62 ms save=44.96 ms
+89/240 cd_pedestrians_000688 prefill=136.64 ms save=42.79 ms
+90/240 cd_pedestrians_000689 prefill=136.47 ms save=42.92 ms
+91/240 cd_pedestrians_000690 prefill=136.58 ms save=43.58 ms
+92/240 cd_pedestrians_000691 prefill=137.41 ms save=42.81 ms
+93/240 cd_pedestrians_000692 prefill=136.96 ms save=42.19 ms
+94/240 cd_pedestrians_000693 prefill=136.95 ms save=42.81 ms
+95/240 cd_pedestrians_000694 prefill=137.25 ms save=42.38 ms
+96/240 cd_pedestrians_000695 prefill=136.44 ms save=44.59 ms
+97/240 cd_pedestrians_000696 prefill=136.92 ms save=42.48 ms
+98/240 cd_pedestrians_000697 prefill=136.73 ms save=43.36 ms
+99/240 cd_pedestrians_000698 prefill=136.93 ms save=42.69 ms
+100/240 cd_pedestrians_000699 prefill=137.04 ms save=44.51 ms
+101/240 cd_pedestrians_000700 prefill=137.35 ms save=42.33 ms
+102/240 cd_pedestrians_000701 prefill=137.09 ms save=42.14 ms
+103/240 cd_pedestrians_000702 prefill=138.11 ms save=42.98 ms
+104/240 cd_pedestrians_000703 prefill=137.16 ms save=44.02 ms
+105/240 cd_pedestrians_000704 prefill=137.50 ms save=43.47 ms
+106/240 cd_pedestrians_000705 prefill=136.94 ms save=42.65 ms
+107/240 cd_pedestrians_000706 prefill=139.44 ms save=47.08 ms
+108/240 cd_pedestrians_000707 prefill=136.82 ms save=44.54 ms
+109/240 cd_pedestrians_000708 prefill=137.15 ms save=44.23 ms
+110/240 cd_pedestrians_000709 prefill=137.18 ms save=44.32 ms
+111/240 cd_pedestrians_000710 prefill=136.97 ms save=44.99 ms
+112/240 cd_pedestrians_000711 prefill=137.10 ms save=44.33 ms
+113/240 cd_pedestrians_000712 prefill=137.27 ms save=44.52 ms
+114/240 cd_pedestrians_000713 prefill=136.85 ms save=44.60 ms
+115/240 cd_pedestrians_000714 prefill=136.82 ms save=42.71 ms
+116/240 cd_pedestrians_000715 prefill=136.84 ms save=42.22 ms
+117/240 cd_pedestrians_000716 prefill=136.97 ms save=42.23 ms
+118/240 cd_pedestrians_000717 prefill=136.72 ms save=44.07 ms
+119/240 cd_pedestrians_000718 prefill=137.58 ms save=43.68 ms
+120/240 cd_pedestrians_000719 prefill=137.53 ms save=42.66 ms
+121/240 cd_PETS2006_000730 prefill=137.31 ms save=42.51 ms
+122/240 cd_PETS2006_000731 prefill=136.89 ms save=44.00 ms
+123/240 cd_PETS2006_000732 prefill=136.99 ms save=43.31 ms
+124/240 cd_PETS2006_000733 prefill=137.19 ms save=55.65 ms
+125/240 cd_PETS2006_000734 prefill=136.81 ms save=42.22 ms
+126/240 cd_PETS2006_000735 prefill=136.64 ms save=42.20 ms
+127/240 cd_PETS2006_000736 prefill=136.76 ms save=43.03 ms
+128/240 cd_PETS2006_000737 prefill=137.01 ms save=43.55 ms
+129/240 cd_PETS2006_000738 prefill=137.19 ms save=59.33 ms
+130/240 cd_PETS2006_000739 prefill=137.25 ms save=43.83 ms
+131/240 cd_PETS2006_000740 prefill=138.27 ms save=43.13 ms
+132/240 cd_PETS2006_000741 prefill=137.14 ms save=43.81 ms
+133/240 cd_PETS2006_000742 prefill=137.69 ms save=44.90 ms
+134/240 cd_PETS2006_000743 prefill=136.48 ms save=70.54 ms
+135/240 cd_PETS2006_000744 prefill=173.04 ms save=50.96 ms
+136/240 cd_PETS2006_000745 prefill=141.66 ms save=48.90 ms
+137/240 cd_PETS2006_000746 prefill=139.59 ms save=48.30 ms
+138/240 cd_PETS2006_000747 prefill=136.27 ms save=44.12 ms
+139/240 cd_PETS2006_000748 prefill=134.17 ms save=44.14 ms
+140/240 cd_PETS2006_000749 prefill=152.45 ms save=43.91 ms
+141/240 cd_PETS2006_000750 prefill=134.08 ms save=44.21 ms
+142/240 cd_PETS2006_000751 prefill=134.33 ms save=44.31 ms
+143/240 cd_PETS2006_000752 prefill=134.82 ms save=44.35 ms
+144/240 cd_PETS2006_000753 prefill=135.04 ms save=44.35 ms
+145/240 cd_PETS2006_000754 prefill=134.29 ms save=44.37 ms
+146/240 cd_PETS2006_000755 prefill=134.07 ms save=43.94 ms
+147/240 cd_PETS2006_000756 prefill=134.31 ms save=44.17 ms
+148/240 cd_PETS2006_000757 prefill=134.14 ms save=44.09 ms
+149/240 cd_PETS2006_000758 prefill=134.02 ms save=41.34 ms
+150/240 cd_PETS2006_000759 prefill=134.32 ms save=41.69 ms
+151/240 cd_PETS2006_000760 prefill=134.24 ms save=41.84 ms
+152/240 cd_PETS2006_000761 prefill=133.93 ms save=44.14 ms
+153/240 cd_PETS2006_000762 prefill=134.42 ms save=41.50 ms
+154/240 cd_PETS2006_000763 prefill=136.56 ms save=44.30 ms
+155/240 cd_PETS2006_000764 prefill=134.90 ms save=44.01 ms
+156/240 cd_PETS2006_000765 prefill=135.76 ms save=43.99 ms
+157/240 cd_PETS2006_000766 prefill=133.98 ms save=44.14 ms
+158/240 cd_PETS2006_000767 prefill=134.26 ms save=43.98 ms
+159/240 cd_PETS2006_000768 prefill=134.18 ms save=43.95 ms
+160/240 cd_PETS2006_000769 prefill=134.19 ms save=42.75 ms
+161/240 cd_backdoor_001180 prefill=134.29 ms save=41.50 ms
+162/240 cd_backdoor_001181 prefill=134.20 ms save=41.46 ms
+163/240 cd_backdoor_001182 prefill=134.34 ms save=41.22 ms
+164/240 cd_backdoor_001183 prefill=134.34 ms save=41.97 ms
+165/240 cd_backdoor_001184 prefill=134.42 ms save=42.18 ms
+166/240 cd_backdoor_001185 prefill=134.36 ms save=41.34 ms
+167/240 cd_backdoor_001186 prefill=134.84 ms save=42.62 ms
+168/240 cd_backdoor_001187 prefill=155.26 ms save=60.32 ms
+169/240 cd_backdoor_001188 prefill=136.24 ms save=41.43 ms
+170/240 cd_backdoor_001189 prefill=134.36 ms save=41.64 ms
+171/240 cd_backdoor_001190 prefill=134.59 ms save=41.97 ms
+172/240 cd_backdoor_001191 prefill=139.45 ms save=42.25 ms
+173/240 cd_backdoor_001192 prefill=134.51 ms save=42.38 ms
+174/240 cd_backdoor_001193 prefill=134.51 ms save=42.16 ms
+175/240 cd_backdoor_001194 prefill=134.38 ms save=42.22 ms
+176/240 cd_backdoor_001195 prefill=134.50 ms save=42.21 ms
+177/240 cd_backdoor_001196 prefill=134.65 ms save=41.99 ms
+178/240 cd_backdoor_001197 prefill=134.53 ms save=41.63 ms
+179/240 cd_backdoor_001198 prefill=156.72 ms save=41.91 ms
+180/240 cd_backdoor_001199 prefill=134.19 ms save=41.20 ms
+181/240 cd_backdoor_001200 prefill=134.41 ms save=42.29 ms
+182/240 cd_backdoor_001201 prefill=134.88 ms save=42.39 ms
+183/240 cd_backdoor_001202 prefill=143.07 ms save=45.98 ms
+184/240 cd_backdoor_001203 prefill=142.35 ms save=46.10 ms
+185/240 cd_backdoor_001204 prefill=135.29 ms save=44.94 ms
+186/240 cd_backdoor_001205 prefill=144.48 ms save=50.52 ms
+187/240 cd_backdoor_001206 prefill=137.63 ms save=45.98 ms
+188/240 cd_backdoor_001207 prefill=141.45 ms save=45.70 ms
+189/240 cd_backdoor_001208 prefill=139.73 ms save=45.44 ms
+190/240 cd_backdoor_001209 prefill=142.26 ms save=48.78 ms
+191/240 cd_backdoor_001210 prefill=137.38 ms save=44.98 ms
+192/240 cd_backdoor_001211 prefill=133.93 ms save=43.73 ms
+193/240 cd_backdoor_001212 prefill=134.38 ms save=44.10 ms
+194/240 cd_backdoor_001213 prefill=134.11 ms save=44.40 ms
+195/240 cd_backdoor_001214 prefill=134.02 ms save=44.14 ms
+196/240 cd_backdoor_001215 prefill=134.45 ms save=43.94 ms
+197/240 cd_backdoor_001216 prefill=134.17 ms save=43.97 ms
+198/240 cd_backdoor_001217 prefill=138.06 ms save=48.34 ms
+199/240 cd_backdoor_001218 prefill=139.53 ms save=48.63 ms
+200/240 cd_backdoor_001219 prefill=137.19 ms save=45.60 ms
+201/240 cd_bungalows_000980 prefill=134.78 ms save=44.04 ms
+202/240 cd_bungalows_000981 prefill=139.76 ms save=50.97 ms
+203/240 cd_bungalows_000982 prefill=140.70 ms save=49.34 ms
+204/240 cd_bungalows_000983 prefill=135.08 ms save=44.79 ms
+205/240 cd_bungalows_000984 prefill=135.60 ms save=44.49 ms
+206/240 cd_bungalows_000985 prefill=134.03 ms save=43.75 ms
+207/240 cd_bungalows_000986 prefill=134.30 ms save=44.04 ms
+208/240 cd_bungalows_000987 prefill=134.17 ms save=44.05 ms
+209/240 cd_bungalows_000988 prefill=134.16 ms save=44.02 ms
+210/240 cd_bungalows_000989 prefill=134.41 ms save=43.91 ms
+211/240 cd_bungalows_000990 prefill=134.18 ms save=43.99 ms
+212/240 cd_bungalows_000991 prefill=134.25 ms save=43.93 ms
+213/240 cd_bungalows_000992 prefill=134.27 ms save=44.06 ms
+214/240 cd_bungalows_000993 prefill=134.22 ms save=44.00 ms
+215/240 cd_bungalows_000994 prefill=135.36 ms save=44.30 ms
+216/240 cd_bungalows_000995 prefill=135.02 ms save=44.62 ms
+217/240 cd_bungalows_000996 prefill=134.38 ms save=44.18 ms
+218/240 cd_bungalows_000997 prefill=134.51 ms save=43.96 ms
+219/240 cd_bungalows_000998 prefill=134.52 ms save=44.00 ms
+220/240 cd_bungalows_000999 prefill=133.95 ms save=43.89 ms
+221/240 cd_bungalows_001000 prefill=134.25 ms save=43.91 ms
+222/240 cd_bungalows_001001 prefill=134.60 ms save=43.89 ms
+223/240 cd_bungalows_001002 prefill=134.14 ms save=44.10 ms
+224/240 cd_bungalows_001003 prefill=134.18 ms save=44.50 ms
+225/240 cd_bungalows_001004 prefill=135.06 ms save=44.46 ms
+226/240 cd_bungalows_001005 prefill=134.40 ms save=43.78 ms
+227/240 cd_bungalows_001006 prefill=134.79 ms save=43.88 ms
+228/240 cd_bungalows_001007 prefill=134.39 ms save=44.29 ms
+229/240 cd_bungalows_001008 prefill=134.78 ms save=44.08 ms
+230/240 cd_bungalows_001009 prefill=134.54 ms save=43.87 ms
+231/240 cd_bungalows_001010 prefill=134.32 ms save=43.76 ms
+232/240 cd_bungalows_001011 prefill=134.24 ms save=43.92 ms
+233/240 cd_bungalows_001012 prefill=134.43 ms save=43.92 ms
+234/240 cd_bungalows_001013 prefill=134.31 ms save=43.84 ms
+235/240 cd_bungalows_001014 prefill=134.27 ms save=43.89 ms
+236/240 cd_bungalows_001015 prefill=134.47 ms save=43.88 ms
+237/240 cd_bungalows_001016 prefill=134.31 ms save=43.89 ms
+238/240 cd_bungalows_001017 prefill=134.36 ms save=43.90 ms
+239/240 cd_bungalows_001018 prefill=134.97 ms save=43.89 ms
+240/240 cd_bungalows_001019 prefill=134.16 ms save=43.76 ms
+E2 100/1494 pairs
+E2 200/1494 pairs
+E2 300/1494 pairs
+E2 400/1494 pairs
+E2 500/1494 pairs
+E2 600/1494 pairs
+E2 700/1494 pairs
+E2 800/1494 pairs
+E2 900/1494 pairs
+E2 1000/1494 pairs
+E2 1100/1494 pairs
+E2 1200/1494 pairs
+E2 1300/1494 pairs
+E2 1400/1494 pairs
+E2 complete runs/rq1_v1/e2
+Completed 2026-12-17T18:27:39+08:00

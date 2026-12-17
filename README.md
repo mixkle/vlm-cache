@@ -67,3 +67,25 @@ bash ops/run_pipeline.sh e1-full
 | correlation_summary.csv | 各背景内按强度点求相关，再等权汇总。常数序列无相关系数 |
 
 相对 L2 以当前帧为分母，范数比为历史帧除以当前帧。计算前转 FP32，近零范数会排除在可复用候选之外。E1 的固定色块和整数平移属于受控变化，不能推导真实视频冗余、问答准确率、加速比或通信节省。
+
+## E2–E4 时序、预测和替换实验
+
+[查看 E2–E4 综合结果与选题建议](results/rq1_v1/temporal_summary.md)
+
+在完成同一 RUN_ID 的 E0 与完整 E1 后，运行以下命令。复用现有结果时保持 RUN_ID=rq1_v1，勿重新执行 setup 来更换依赖版本。
+
+```bash
+bash ops/run_pipeline.sh e2
+bash ops/run_pipeline.sh e3
+bash ops/run_pipeline.sh e4
+bash ops/run_pipeline.sh verify-temporal
+```
+
+也可用 `bash ops/run_pipeline.sh temporal` 顺序执行以上四步。E2 的帧缓存支持断点续跑，`e2-analyze` 可从现有缓存仅重算统计。E3 只读 E1、E2 的 Parquet 明细。E4 在模型和 E0 指纹相同、E1 背景就绪时可独立运行，每个 GPU 作业都会重新检查空闲状态。使用 [实验协议](configs/temporal.yaml) 和 [CDnet 归档校验值](configs/cdnet.json) 复现本次参数。
+
+- [E2 真实序列](results/rq1_v1/e2/report.md) 使用 [CDnet 2014](https://changedetection.net/dataset2014) baseline 和 shadow 中 6 个不同机位。各段从 temporalROI 中部取连续 40 帧，Δ 为原始帧差。没有使用分割标注来筛选画面或代替变化掩码。数据集引用为 Wang 等，CDnet 2014: An Expanded Change Detection Benchmark Dataset，CVPR Workshops 2014。
+- [E3 更新预测](results/rq1_v1/e3/report.md) 为 12 张背景和 6 段序列分别固定 2:1 的校准/测试划分，独立报告合成与真实数据。测试集只评估预设策略。更新预算越低，复用比例越高。预测指标统计以无填充的有效网格为准。
+- [E4 离线替换](results/rq1_v1/e4/report.md) 对 48 道冻结的合成问答比较完整推理、精确切分、历史缓存、随机、像素和真实误差排序。问题使用单 Token 的 A/B 选项。所有近似方案均重算视觉结束标记之后的文本，且包括结束标记本身。实际替换分母包含填充位置，和 E3 有效单元口径不同。
+- [复核日志](results/rq1_v1/logs/verify-temporal.log) 保存独立读回明细后的检查结果。测试命令会核对配对、联合阈值、数据集隔离、固定预算下的召回上限、问答标签与概率、端点以及报告链接。
+
+新实验的完整输出位于远端 `runs/<RUN_ID>/e2`、`e3`、`e4`。实验归档和问答输入图像保存在远端 data 子目录。同步回本地的结果包括报告、PDF、PNG、清单、日志和 CSV，逐 head 明细及模型缓存不回传。仅做本地结果查看时无需安装 GPU 依赖。

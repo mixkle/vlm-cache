@@ -1,0 +1,21 @@
+2026-12-17T18:27:40+08:00 rq1_v1 e3
+E1 calibration complete
+E1 test complete
+E2 calibration complete
+E2 test complete
+E3 complete
+Completed 2026-12-17T18:28:01+08:00
+2026-12-17T18:29:23+08:00 rq1_v1 e3
+E1 calibration complete
+E1 test complete
+E2 calibration complete
+E2 test complete
+E3 complete
+30 direct patch / float64 KV checks passed
+         pair_mean  across_positions  ...  position_count  pair_count
+kv_type                               ...                            
+K         0.751866         -0.251620  ...      175.666667       169.0
+V         0.768009         -0.254911  ...      175.666667       169.0
+
+[2 rows x 5 columns]
+Completed 2026-12-17T18:29:55+08:00

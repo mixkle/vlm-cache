@@ -1,0 +1,19 @@
+seed: 42
+sequences:
+  highway: [baseline, calibration]
+  office: [baseline, test]
+  pedestrians: [baseline, calibration]
+  PETS2006: [baseline, calibration]
+  backdoor: [shadow, test]
+  bungalows: [shadow, calibration]
+frames: 40
+stride: 1
+deltas: [1, 2, 4, 8, 16]
+control_count: 20
+e1_test: [1532, 31735, 26564, 41635]
+high_error: [0.05, 0.10, 0.20]
+update: [0.10, 0.25, 0.50]
+reuse: [0, 0.25, 0.50, 0.75, 0.90, 1]
+mask_seeds: [42, 43, 44]
+split_max_kl: 0.005
+split_max_relative_l2: 0.05

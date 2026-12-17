@@ -1,0 +1,5 @@
+pair_id,question_id,background,event,changed_event,history_answer,history_pred,gt_answer,full_answer,method,unit,ratio_target,ratio_actual,seed,reuse_answer,correct,agreement,stale_answer,kl,logit_relative_l2,p_A,p_B,delta_p_A,priority
+26564_color_change,26564_color_change,26564,color_change,True,B,B,A,A,pixel,token,0.9,0.8984375,-1,B,False,False,True,0.6571289300918579,0.0852422565221786,0.4378235042095184,0.562176525592804,-0.524849534034729,0
+41635_side_change,41635_side_change,41635,side_change,True,A,A,B,B,pixel,token,0.9,0.8984375,-1,A,False,False,True,0.3487991988658905,0.0554239265620708,0.531209409236908,0.4687906503677368,0.3982451558113098,0
+162130_color_change,162130_color_change,162130,color_change,True,B,B,A,A,oracle,token,0.9,0.8984375,-1,B,False,False,True,4.008457660675049,0.0833489671349525,0.0159063916653394,0.9840936064720154,-0.9700300097465516,1
+41635_color_change,41635_color_change,41635,color_change,True,B,B,A,A,oracle,token,0.9,0.8984375,-1,B,False,False,True,3.139050245285034,0.0815187841653823,0.0373268835246562,0.9626730680465698,-0.9446868896484376,1

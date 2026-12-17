@@ -1,0 +1,44 @@
+[
+  {
+    "name": "highway",
+    "source": "https://changedetection.net/static/dataset/baseline/highway.zip",
+    "sha256": "44878b640a1c8c9e9a5fb5c447c596c7d21ccdf032dfc3f869313375fb1b210c",
+    "start": 470,
+    "end": 1700
+  },
+  {
+    "name": "office",
+    "source": "https://changedetection.net/static/dataset/baseline/office.zip",
+    "sha256": "5ef03b2d19ff6f070149ad812ed6963280771ab07028a2f47b07511089028f10",
+    "start": 570,
+    "end": 2050
+  },
+  {
+    "name": "pedestrians",
+    "source": "https://changedetection.net/static/dataset/baseline/pedestrians.zip",
+    "sha256": "4a8a3d86bbabe78c1dc89e8923dfbe89bb1f9f397d2b4ffbc7e321acee1ecff2",
+    "start": 300,
+    "end": 1099
+  },
+  {
+    "name": "PETS2006",
+    "source": "https://changedetection.net/static/dataset/baseline/PETS2006.zip",
+    "sha256": "37c4ada16b4ca6f65c79958f6047c8b8ccb65b8b9ce9e23d199a4799b7736241",
+    "start": 300,
+    "end": 1200
+  },
+  {
+    "name": "backdoor",
+    "source": "https://changedetection.net/static/dataset/shadow/backdoor.zip",
+    "sha256": "9e222ff8cadb1833384ddc8f6be15a2a20aa56a602d372d9ea091aad90a29538",
+    "start": 400,
+    "end": 2000
+  },
+  {
+    "name": "bungalows",
+    "source": "https://changedetection.net/static/dataset/shadow/bungalows.zip",
+    "sha256": "e6607bf48e33ef16cfeee161ceb7d09dc26b69c6b94f56f78b8b3c0e6fa6d70f",
+    "start": 300,
+    "end": 1700
+  }
+]

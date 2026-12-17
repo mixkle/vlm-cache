@@ -1,0 +1,15 @@
+2026-12-17T18:28:05+08:00 rq1_v1 verify-temporal
+E2: 1494 pairs and 55074816 head records verified
+E3: 18450 predictions; group isolation, nested budgets and oracle ceiling verified
+E4: 48 frozen labels, option scores, controls and 2,064 trials verified
+Completed 2026-12-17T18:28:09+08:00
+2026-12-17T18:30:09+08:00 rq1_v1 verify-temporal
+E2: 1494 pairs and 55074816 head records verified
+E3: 18450 predictions; group isolation, nested budgets and oracle ceiling verified
+E4: 48 frozen labels, option scores, controls and 2,064 trials verified
+Completed 2026-12-17T18:30:14+08:00
+2026-12-17T18:30:48+08:00 rq1_v1 verify-temporal
+E2: 1494 pairs and 55074816 head records verified
+E3: 18450 predictions; group isolation, nested budgets and oracle ceiling verified
+E4: 48 frozen labels, option scores, controls and 2,064 trials verified
+Completed 2026-12-17T18:30:53+08:00

@@ -33,7 +33,31 @@ e1() {
     python scripts/e1_controlled.py
     python scripts/generate_report.py
 }
+e2() {
+    export STAGE=e2
+    python scripts/download_cdnet.py
+    python scripts/prepare_e2.py
+    python scripts/check_gpu.py scripts/extract_cache.py
+    python scripts/e2_temporal.py
+}
+e3() {
+    export STAGE=e3
+    python scripts/e3_token_layer.py
+    python scripts/temporal_diagnostics.py
+}
+e4() {
+    export STAGE=e4
+    python scripts/prepare_e4.py
+    python scripts/check_gpu.py scripts/e4_reuse.py
+    python scripts/e4_report.py
+}
 case "$1" in
+  verify-temporal) python scripts/verify_temporal.py; python scripts/temporal_summary.py ;;
+  e2) e2 ;;
+  e2-analyze) STAGE=e2 python scripts/e2_temporal.py ;;
+  e3) e3 ;;
+  e4) e4 ;;
+  temporal) e2; e3; e4; python scripts/verify_temporal.py; python scripts/temporal_summary.py ;;
   setup) setup ;;
   test) python -m pytest -q ;;
   verify) python scripts/verify_results.py ;;
