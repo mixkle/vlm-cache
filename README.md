@@ -4,6 +4,7 @@
 
 ## 查看本次实验
 
+- [C1 跨图像与 C2 跨上下文偏移实验报告](results/ctx_offset_v1/full/report.md) · [C0 因果对照](results/ctx_offset_v1/c0/report.md) · [Smoke 验收](results/ctx_offset_v1/smoke/report.md) · [统计表](results/ctx_offset_v1/full/metrics/statistics.csv)
 - [E0 缓存一致性检查](results/rq1_v1/e0/e0_report.md)
 - [3 张背景的小规模验证](results/rq1_v1/smoke/report.md)
 - [12 张背景的受控实验](results/rq1_v1/full/report.md)
@@ -89,3 +90,29 @@ bash ops/run_pipeline.sh verify-temporal
 - [复核日志](results/rq1_v1/logs/verify-temporal.log) 保存独立读回明细后的检查结果。测试命令会核对配对、联合阈值、数据集隔离、固定预算下的召回上限、问答标签与概率、端点以及报告链接。
 
 新实验的完整输出位于远端 `runs/<RUN_ID>/e2`、`e3`、`e4`。实验归档和问答输入图像保存在远端 data 子目录。同步回本地的结果包括报告、PDF、PNG、清单、日志和 CSV，逐 head 明细及模型缓存不回传。仅做本地结果查看时无需安装 GPU 依赖。
+
+## 上下文诱导的视觉 KV 偏移实验
+
+[正式实验](results/ctx_offset_v1/full/report.md) 包含 72 张图像与 25 条前缀的 1,800 次独立预填充，另用 12 张测试原图检查中性参考的影响。视觉距离与偏移距离高度相关，但视觉近邻预测未优于均值。语义近邻在未见主题上的平均增益为 K 0.0267、V 0.0185，均未达到预设的 0.10。上述结果仅衡量缓存重构，未检验问答质量或端到端加速。
+
+[冻结清单](results/ctx_offset_v1/manifests/frozen_manifest.json) 中的 `approval.labels` 是实际分析使用的人工复核标签，`images.csv` 保留 COCO 初始标签。[验收记录](results/ctx_offset_v1/full/verification.json) 列出服务器端检查的文件，其中完整配对表和逐来源明细保留在服务器。可用[逐样本预测表](results/ctx_offset_v1/full/metrics/prediction_metrics.csv) 的 `error_sq` 和 `truth_sq` 复算各方法的 G。
+
+本轮使用独立运行目录 `ctx_offset_v1`，详细假设见 [实验指导文档](Context_Induced_Visual_KV_Offset_Preliminary_Plan.md)。需要已安装的项目环境、固定版本的 Qwen2.5-VL-3B-Instruct 和可用的 SSH 配置。以下命令在项目根目录执行，自动部署并拉回结果。
+
+1. 运行 `bash ops/run_pipeline.sh ctx-prepare`。脚本下载 COCO 2017 实例标注和入选图像，生成 72 张输入，验证 26 条指令，下载和校验冻结的 MiniLM 句向量模型。准备阶段使用 CPU。
+2. 用浏览器打开 `results/ctx_offset_v1/review/review.html`。逐张确认分层和内容，核对同义与对立指令。可以修改人物和交通工具标签。导出 `approved.json` 并放入同目录。需要调整文字或分层时先修订配置并重新准备，旧的复核文件会因清单变更失效。
+3. 运行 `bash ops/run_pipeline.sh ctx-freeze` 验证复核文件、图片和实验清单，冻结后禁止覆盖。复核前不得执行实际推理。
+4. 运行 `bash ops/run_pipeline.sh ctx-all`。依次执行 C0、Smoke、Full、C1、C2、报告及验收。每个推理阶段选一张空闲 GPU，若无可用卡则打印状态并以 75 退出。可用 `ctx-c0`、`ctx-smoke`、`ctx-full`、`ctx-c1`、`ctx-c2`、`ctx-report` 和 `ctx-verify` 单独执行。重跑采集会重新核对指纹与校验和，仅重建缺失、损坏或不匹配的缓存。
+5. 本地查看 `results/ctx_offset_v1/full/report.md`。单独拉回可运行 `RUN_ID=ctx_offset_v1 bash ops/pull_results.sh`。缓存、嵌入、Parquet 配对表、逐图逐头幅度及逐来源 Token 明细保留在服务器。图像来源、许可和 SHA256 记录在 manifests 下。
+
+Smoke 仅从训练来源中取样，内部临时按 4/2/2 划分。两张测试原图只有一个独立图像对，Spearman 记为 NA。只有两个主题轴时无法进行留一主题的嵌套调参，流程测试使用固定 k=1 和 τ=0.05。Full 首先比较有效视觉位置，另存全位置结果。A2 和 A3 分组由训练原图的视觉相似度三分位数确定，A4 采用下一主题同版本作为对照。C2 按主题和词汇重叠度分层。图像内容标签仅用于原图。未见改写与留一主题的预测分开报告。
+
+测试可执行 `PYTHONPATH=src MPLBACKEND=Agg python -m pytest -q`。合成测试在临时目录内验证两种实验规模的控制逻辑和报告路径，不写入真实结果目录。
+
+### 后台等待 GPU
+
+完成复核与冻结后，在本地项目根目录运行 `bash ops/ctx_watch.sh start`，服务器会使用已经部署的代码。用 `bash ops/ctx_watch.sh status` 查看会话、最近一次选卡快照和进度日志。启动前需要已部署的项目以及本地与服务器两端的 tmux。
+
+远程会话 `vlm-ctx-offset-v1` 每 5 秒检查所有 GPU。只选无计算进程、空闲显存至少 20480 MiB、利用率至多 5% 的卡，在获取设备锁后再次核实。C0、Smoke、Full 分别选卡，进入 CPU 分析时释放设备。实验出错或验收未通过时终止，退出码记录在 `runs/ctx_offset_v1/logs/ctx-watch.log`。直接运行 `ctx-all` 时仍会在无卡时立即返回 75。
+
+远程任务独立于本地终端，在服务器重启后需要重新启动。自动回传由本地 tmux 会话 `vlm-ctx-offset-v1-pull` 执行，需要本地 WSL 保持运行并能通过 SSH 访问服务器。若本地会话中断，重新连接后执行 `bash ops/ctx_watch.sh follow` 即可恢复回传，无需重启服务器实验。

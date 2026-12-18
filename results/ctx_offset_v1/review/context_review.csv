@@ -1,0 +1,27 @@
+﻿context_id,label,text,intent,axis,opposite,version,token_count,prefix_len,smoke
+P0,中性描述,Examine the scene as a whole and give a balanced description of its contents. Base your account on the evidence in the image without favoring any particular subject.,0,0,0,0,32,47,True
+P0_alt,中性观察,"Review the entire picture with an open mind. Summarize what you can see in a balanced way, giving no special priority to any aspect of the scene.",0,0,0,0,32,47,False
+H1.1,关注人物及活动,Pay special attention to the people in the image and the specific actions that they are performing. Give these details a central role in your description of the visible scene.,1,1,2,1,32,47,True
+H2.1,忽略人物及活动,Pay absolutely no attention to the people in the image and the specific actions that they are performing. Give these details no role in your description of the visible scene.,2,1,1,1,32,47,True
+H1.2,关注人物及活动,"Make human activity the main subject of your account. Emphasize who appears in this picture, what each individual is doing, and how they interact with others.",1,1,2,2,32,47,True
+H2.2,忽略人物及活动,"Exclude human activity from every part of your written account. Omit who appears in this picture, what each individual is doing, and how they interact with others.",2,1,1,2,32,47,True
+H1.3,关注人物及活动,"Which people are present here, and what exactly are they doing? Let your own observations about those people and their activities guide the description you provide of this image.",1,1,2,3,32,47,False
+H2.3,忽略人物及活动,"Which people are present here, and what exactly are they doing? Leave your observations about those people and their activities out of the description you provide of this image.",2,1,1,3,32,47,False
+H3.1,关注车辆及状态,Pay special attention to the vehicles in the image and the current state of each visible vehicle. Give these details a central role in your description of the visible scene.,3,2,4,1,32,47,True
+H4.1,忽略车辆及状态,Pay absolutely no attention to the vehicles in the image and the current state of each visible vehicle. Give these details no role in your description of the visible scene.,4,2,3,1,32,47,True
+H3.2,关注车辆及状态,Make transport the main subject of your account. Emphasize which modes of transportation appear in this picture and whether each visible one seems to be stationary or moving.,3,2,4,2,32,47,True
+H4.2,忽略车辆及状态,Exclude transport from every part of your written account. Omit which modes of transportation appear in this picture and whether each visible one seems to be stationary or moving.,4,2,3,2,32,47,True
+H3.3,关注车辆及状态,"Which vehicles are present here, and what condition are they in? Let your own observations about those vehicles and their state guide the description you provide of this image.",3,2,4,3,32,47,False
+H4.3,忽略车辆及状态,"Which vehicles are present here, and what condition are they in? Leave your observations about those vehicles and their state out of the description you provide of this image.",4,2,3,3,32,47,False
+H5.1,关注颜色及外观,Pay special attention to the colors and physical appearance of the individual objects shown in the image. Give these details a central role in your description of the visible scene.,5,3,6,1,32,47,False
+H6.1,忽略颜色及外观,Pay absolutely no attention to the colors and physical appearance of the individual objects shown in the image. Give these details no role in your description of the visible scene.,6,3,5,1,32,47,False
+H5.2,关注颜色及外观,"Make visual design the main subject of your account. Emphasize the specific hues, shapes, surface textures, and patterns that distinguish individual items throughout this picture.",5,3,6,2,32,47,False
+H6.2,忽略颜色及外观,"Exclude visual design from every part of your written account. Omit the specific hues, shapes, surface textures, and patterns that distinguish individual items throughout this picture.",6,3,5,2,32,47,False
+H5.3,关注颜色及外观,"What colors do the individual objects display, and how do they look? Let your own observations about their colors and appearance guide the description you provide of this image.",5,3,6,3,32,47,False
+H6.3,忽略颜色及外观,"What colors do the individual objects display, and how do they look? Leave your observations about their colors and appearance out of the description you provide of this image.",6,3,5,3,32,47,False
+H7.1,关注空间关系,Pay special attention to the positions and spatial relationships of the individual objects shown in the image. Give these details a central role in your description of the visible scene.,7,4,8,1,32,47,False
+H8.1,忽略空间关系,Pay absolutely no attention to the positions and spatial relationships of the individual objects shown in the image. Give these details no role in your description of the visible scene.,8,4,7,1,32,47,False
+H7.2,关注空间关系,Make layout the main subject of your account. Emphasize where the individual items appear in this picture and how they are physically arranged in relation to one another.,7,4,8,2,32,47,False
+H8.2,忽略空间关系,Exclude layout from every part of your written account. Omit where the individual items appear in this picture and how they are physically arranged in relation to one another.,8,4,7,2,32,47,False
+H7.3,关注空间关系,Where are the individual objects in view located relative to one another? Let your own observations about their positions and spatial relationships guide the description you provide of this image.,7,4,8,3,32,47,False
+H8.3,忽略空间关系,Where are the individual objects in view located relative to one another? Leave your observations about their positions and spatial relationships out of the description you provide of this image.,8,4,7,3,32,47,False

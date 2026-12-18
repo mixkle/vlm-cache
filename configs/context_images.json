@@ -1,0 +1,92 @@
+{
+  "单人": {
+    "people": 1,
+    "min_area_ratio": 0.06
+  },
+  "多人": {
+    "people_min": 3,
+    "min_area_ratio": 0.008
+  },
+  "自行车": {
+    "any": [
+      "bicycle"
+    ],
+    "min_area_ratio": 0.025
+  },
+  "汽车": {
+    "any": [
+      "car"
+    ],
+    "min_area_ratio": 0.06
+  },
+  "公交": {
+    "any": [
+      "bus"
+    ],
+    "min_area_ratio": 0.06
+  },
+  "火车": {
+    "any": [
+      "train"
+    ],
+    "min_area_ratio": 0.06
+  },
+  "动物": {
+    "any": [
+      "bird",
+      "cat",
+      "dog",
+      "horse",
+      "sheep",
+      "cow",
+      "elephant",
+      "bear",
+      "zebra",
+      "giraffe"
+    ],
+    "min_area_ratio": 0.06
+  },
+  "运动": {
+    "any": [
+      "skis",
+      "snowboard",
+      "sports ball",
+      "tennis racket",
+      "frisbee",
+      "baseball bat",
+      "surfboard",
+      "skateboard"
+    ],
+    "min_area_ratio": 0.06
+  },
+  "餐饮": {
+    "any": [
+      "pizza",
+      "sandwich",
+      "hot dog",
+      "cake",
+      "donut"
+    ],
+    "min_area_ratio": 0.06
+  },
+  "室内家具": {
+    "any": [
+      "couch",
+      "bed",
+      "dining table"
+    ],
+    "min_area_ratio": 0.14
+  },
+  "户外街景": {
+    "any": [
+      "traffic light",
+      "stop sign",
+      "fire hydrant",
+      "parking meter"
+    ],
+    "min_area_ratio": 0.005
+  },
+  "多类别": {
+    "classes_min": 7
+  }
+}

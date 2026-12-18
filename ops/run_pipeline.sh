@@ -1,4 +1,5 @@
 source "$(dirname "$0")/common.sh"
+if [[ ${1:-} == ctx-* ]]; then export RUN_ID=ctx_offset_v1; fi
 bash ops/deploy.sh
 status=0
 bash ops/remote_run.sh "${1:-all}" || status=$?

@@ -52,6 +52,7 @@ e4() {
     python scripts/e4_report.py
 }
 case "$1" in
+  ctx-*) bash scripts/context_stage.sh "$1" ;;
   verify-temporal) python scripts/verify_temporal.py; python scripts/temporal_summary.py ;;
   e2) e2 ;;
   e2-analyze) STAGE=e2 python scripts/e2_temporal.py ;;

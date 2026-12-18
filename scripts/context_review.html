@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>视觉 KV 偏移实验 · 样本复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:#172f40;font:16px/1.6 system-ui,sans-serif}main,nav{max-width:1230px;margin:auto;padding:20px}
+header{position:sticky;top:0;background:#153244;color:white;z-index:2}nav,.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}nav{padding-block:12px}a{color:#99e2dd}button{border:0;background:#156a69;color:white;cursor:pointer;font:inherit;padding:7px 15px;border-radius:7px}button:disabled{opacity:.45;cursor:default}nav button{margin-left:auto;background:#afefdc;color:#153244}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}.prompts{grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))}
+article{background:white;border:1px solid #d5dee4;border-radius:12px;overflow:hidden;padding:14px}article:has(.done:checked){border-color:#298879;background:#f3fffa}
+img{width:100%;display:block;cursor:zoom-in}h2{scroll-margin-top:140px;margin-top:36px}
+label{display:inline-flex;align-items:center;gap:4px;cursor:pointer;padding:6px 0}input{width:18px;height:18px;accent-color:#127060}
+small{color:#536f81}p{margin:10px 0}.donebox{border-top:1px solid #dbe6eb;margin-top:8px;display:flex;color:#126761}
+dialog{max-width:96%;border:none;border-radius:12px}dialog::backdrop{background:#142732ce}dialog img{max-width:448px;cursor:zoom-out}dialog .row{justify-content:center}
+</style>
+<header><nav><b>KV 偏移 · v1</b><a href="#images">图像</a><a href="#contexts">指令</a><span id="progress"></span><button id="export" disabled>导出 approved.json</button></nav></header>
+<main>
+<h1>实验前样本复核</h1>
+<p>请核对图片与前缀。勾选“已核对”表示认可分层或指令含义。若需更换图像或修改文本，请记录编号并反馈，暂缓导出。进度尽量保存在当前浏览器，页面离线运行。</p>
+<h2 id="images">01　原图及内容标签</h2>
+<p>勾选表示原图中存在该内容。交通工具包含自行车、摩托、汽车、火车、飞机与船。初始标签来自 COCO，含人群、远景和遮挡时请特别留意。点击图片可看大图及对应变体。</p>
+<section class="cards" id="photos"></section>
+<h2 id="contexts">02　等长前置指令</h2>
+<p>确认每条英文指令符合中文意图，同一意图三种表达含义一致，成对意图的关注方向相反。P0 与 P0_alt 都应保持中性。</p>
+<section class="cards prompts" id="texts"></section>
+<h2>03　提交复核</h2>
+<p>导出后将 approved.json 放在 review.html 所在目录，或直接发回该文件。复核只适用于这批样本。</p>
+<small id="hash"></small>
+</main><dialog><div class="row"></div><button onclick="this.parentNode.close()">关闭</button></dialog>
+<script>
+const study=__PAYLOAD__;
+const el=id=>document.getElementById(id), imgs=el('photos'), txt=el('texts'), btn=el('export');
+const box=(id,name,value=false,done=false)=>'<label class="'+(done?'donebox':'')+'"><input type="checkbox" id="'+id+'" '+(done?'class="done"':'')+(value?' checked':'')+'>'+name+'</label>';
+for(const x of study.images){
+ const k=x.source_id, pics=study.previews[k], card=document.createElement('article');
+ card.innerHTML='<img alt="'+k+'" src="data:image/jpeg;base64,'+pics[0]+'"><b>'+x.stratum+' · '+k+'</b><br><small>'+x.split+(pics.length>1?'　含亮度和遮挡变体':'')+'</small><div class="row">'+box(k+'p','人物',+x.people)+box(k+'v','交通工具',+x.vehicles)+'</div>'+box(k,'已核对',false,true);
+ card.querySelector('img').onclick=()=>{let d=document.querySelector('dialog');d.firstChild.innerHTML=pics.map((p,i)=>'<div>'+['原图','亮度 90%','遮挡 5%'][i]+'<img onclick="this.closest(\'dialog\').close()" src="data:image/jpeg;base64,'+p+'"></div>').join('');d.showModal()};
+ imgs.append(card);
+}
+for(const x of study.contexts){
+ const k=x.context_id,card=document.createElement('article');
+ card.innerHTML='<b>'+k+'　'+x.label+'</b><br><small>'+['中性参考','常规表达','低重叠改写','句式改写'][x.version]+' · '+x.token_count+' tokens'+(x.opposite?' · 对立 H'+x.opposite:'')+'</small><p></p>'+box(k,'已核对',false,true);
+ card.querySelector('p').textContent=x.text;txt.append(card);
+}
+el('hash').textContent=study.digest;
+const boxes=[...document.querySelectorAll('input')];
+try{const old=JSON.parse(localStorage.getItem(study.digest)||'{}');for(const b of boxes)if(typeof old[b.id]==='boolean')b.checked=old[b.id]}catch{}
+function update(){
+ let n=document.querySelectorAll('.done:checked').length;el('progress').textContent=n+' / 74';btn.disabled=n!==74;
+ try{localStorage.setItem(study.digest,JSON.stringify(Object.fromEntries(boxes.map(b=>[b.id,b.checked]))))}catch{}
+}
+document.onchange=e=>{if(!e.target.classList.contains('done'))e.target.closest('article').querySelector('.done').checked=false;update()};update();
+btn.onclick=()=>{
+ const labels={};for(const x of study.images){let k=x.source_id;labels[k]={people:el(k+'p').checked,vehicles:el(k+'v').checked}}
+ const out={digest:study.digest,reviewed:true,reviewed_at:new Date().toISOString(),labels,contexts:study.contexts.map(x=>x.context_id)};
+ const a=document.createElement('a');a.download='approved.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+};
+</script></html>

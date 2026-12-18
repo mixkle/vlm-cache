@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "files": [
+    "report.md",
+    "fig_c1_1.png",
+    "fig_c1_2.png",
+    "fig_c1_3.png",
+    "fig_c1_4.png",
+    "fig_c2_1.png",
+    "fig_c2_2.png",
+    "fig_c2_3.png",
+    "fig_c2_4.png",
+    "offset_norms.csv",
+    "statistics.csv",
+    "prediction_metrics.csv",
+    "c1_token_summary.csv",
+    "c1_pair_metrics.parquet",
+    "c2_pair_metrics.parquet"
+  ],
+  "predictions": 2336
+}

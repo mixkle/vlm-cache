@@ -1,0 +1,7 @@
+{
+  "torch": "2.5.1+cu121",
+  "transformers": "4.53.3",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "revision": "1b5a7674d40a0ac9acef541a46fed12d710bd36b",
+  "semantic_revision": "32b306a94db89678933e090f9549da27812804d0"
+}

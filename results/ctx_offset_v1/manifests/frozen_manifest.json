@@ -1,0 +1,242 @@
+{
+  "files": {
+    "configs/rq1_qwen25vl3b.yaml": "0b8344a22c7d72c3917aa9e840d35110ed95831a27f70d93bf876b857aa99a63",
+    "configs/context_offset_v1.yaml": "bc3553d1a69e91bb178ce95c55913150b2853149c698c4a56f5f36631a69175d",
+    "configs/context_prompts.jsonl": "b544714ee0445eb3a44eb63819e7c5b0c485b91125d5bfe2b4ebc0aaf229f763",
+    "configs/context_images.json": "814d0b5afd90ce20d87508fad671627a2d6c1cc961663bd84d6f9b257a11ca79",
+    "configs/model_sha256.json": "829c6a5e3aa8af5f35646d6a7c4a045d4b625e742e2d32f09f9a42dd5b863ea0",
+    "runs/ctx_offset_v1/manifests/images.csv": "403b7f5d3778b1b93a133edcb737b48e928d0eb40bbf2716daa1d48dcb56ead3",
+    "runs/ctx_offset_v1/manifests/contexts.jsonl": "f3ff9bb67079c018fe69324433baf214e5f7140381d85c75c22146792c9adbce",
+    "runs/ctx_offset_v1/manifests/splits.json": "7989eeca040f7852a9d7bedddbd99fe015d8419291af87bedfc12ed74883eb3b",
+    "runs/ctx_offset_v1/manifests/sources.json": "6f603efba31bf0e8e244a43bd0efa37db309ecf6ed10753cf815bd6c719b78f9",
+    "runs/ctx_offset_v1/manifests/licenses.json": "c144e37d18915909545e03ddd30d36c7b8424d36a09e579311357bf721168147",
+    "runs/ctx_offset_v1/manifests/semantic.npy": "de50f27daa9eb5dc5c0d6d234bb36d9bce4267f0b09edbf646d77d04e3a1fef9"
+  },
+  "approval": {
+    "digest": "12a478ea16549099205a658abbd66c4ad09db510050ed996ca9d1bfddc9788f3",
+    "reviewed": true,
+    "reviewed_at": "2026-12-17T14:53:00.077Z",
+    "labels": {
+      "s032081": {
+        "people": true,
+        "vehicles": false
+      },
+      "s365642": {
+        "people": true,
+        "vehicles": false
+      },
+      "s257478": {
+        "people": true,
+        "vehicles": false
+      },
+      "s527427": {
+        "people": true,
+        "vehicles": false
+      },
+      "s161978": {
+        "people": true,
+        "vehicles": false
+      },
+      "s216296": {
+        "people": true,
+        "vehicles": false
+      },
+      "s113720": {
+        "people": true,
+        "vehicles": false
+      },
+      "s084241": {
+        "people": true,
+        "vehicles": false
+      },
+      "s492077": {
+        "people": true,
+        "vehicles": true
+      },
+      "s426166": {
+        "people": false,
+        "vehicles": true
+      },
+      "s351530": {
+        "people": true,
+        "vehicles": true
+      },
+      "s295809": {
+        "people": false,
+        "vehicles": true
+      },
+      "s132544": {
+        "people": true,
+        "vehicles": false
+      },
+      "s122166": {
+        "people": true,
+        "vehicles": true
+      },
+      "s577932": {
+        "people": true,
+        "vehicles": true
+      },
+      "s407083": {
+        "people": true,
+        "vehicles": true
+      },
+      "s042070": {
+        "people": false,
+        "vehicles": true
+      },
+      "s568290": {
+        "people": false,
+        "vehicles": true
+      },
+      "s568439": {
+        "people": true,
+        "vehicles": true
+      },
+      "s128051": {
+        "people": false,
+        "vehicles": true
+      },
+      "s133567": {
+        "people": true,
+        "vehicles": true
+      },
+      "s344816": {
+        "people": false,
+        "vehicles": true
+      },
+      "s352491": {
+        "people": false,
+        "vehicles": true
+      },
+      "s100274": {
+        "people": false,
+        "vehicles": true
+      },
+      "s094852": {
+        "people": false,
+        "vehicles": false
+      },
+      "s221281": {
+        "people": false,
+        "vehicles": false
+      },
+      "s412887": {
+        "people": false,
+        "vehicles": false
+      },
+      "s520531": {
+        "people": false,
+        "vehicles": false
+      },
+      "s370813": {
+        "people": true,
+        "vehicles": false
+      },
+      "s416343": {
+        "people": true,
+        "vehicles": false
+      },
+      "s052591": {
+        "people": true,
+        "vehicles": false
+      },
+      "s179285": {
+        "people": false,
+        "vehicles": false
+      },
+      "s138241": {
+        "people": false,
+        "vehicles": false
+      },
+      "s321214": {
+        "people": true,
+        "vehicles": false
+      },
+      "s297396": {
+        "people": false,
+        "vehicles": false
+      },
+      "s242060": {
+        "people": false,
+        "vehicles": false
+      },
+      "s286908": {
+        "people": false,
+        "vehicles": false
+      },
+      "s462576": {
+        "people": false,
+        "vehicles": false
+      },
+      "s147205": {
+        "people": false,
+        "vehicles": false
+      },
+      "s035682": {
+        "people": true,
+        "vehicles": false
+      },
+      "s213593": {
+        "people": false,
+        "vehicles": false
+      },
+      "s523194": {
+        "people": false,
+        "vehicles": false
+      },
+      "s110282": {
+        "people": false,
+        "vehicles": false
+      },
+      "s015746": {
+        "people": false,
+        "vehicles": false
+      },
+      "s345356": {
+        "people": true,
+        "vehicles": false
+      },
+      "s097994": {
+        "people": false,
+        "vehicles": false
+      },
+      "s246968": {
+        "people": true,
+        "vehicles": false
+      },
+      "s184324": {
+        "people": true,
+        "vehicles": true
+      }
+    },
+    "contexts": [
+      "P0",
+      "P0_alt",
+      "H1.1",
+      "H2.1",
+      "H1.2",
+      "H2.2",
+      "H1.3",
+      "H2.3",
+      "H3.1",
+      "H4.1",
+      "H3.2",
+      "H4.2",
+      "H3.3",
+      "H4.3",
+      "H5.1",
+      "H6.1",
+      "H5.2",
+      "H6.2",
+      "H5.3",
+      "H6.3",
+      "H7.1",
+      "H8.1",
+      "H7.2",
+      "H8.2",
+      "H7.3",
+      "H8.3"
+    ]
+  }
+}
